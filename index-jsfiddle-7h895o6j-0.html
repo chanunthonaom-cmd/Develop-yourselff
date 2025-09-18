@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSFiddle 7h895o6j</title>
+
+  <style>
+    
+  </style>
+
+  
+</head>
+<body>
+  h1>พัฒนาตนเอง</h1>
+
+<div class="tabs">
+<button onclick="openTab('bmi')">⚖️ คำนวณ BMI เเละ เเคลอรี่</button>
+<button onclick="openTab('food')">🍚 เมนูอาหาร</button>
+<button onclick="openTab('workout')">💪 ท่าออกกำลังกาย</button>
+</div>
+<div id="bmi" class="tab-content active">
+  <div class="container">
+    <h2>คำนวณ BMI & แคลอรี่ที่เหมาะสม</h2>
+
+    <label>น้ำหนัก (กิโลกรัม)</label>
+    <input type="number" id="weight">
+
+    <label>ส่วนสูง (เซนติเมตร)</label>
+    <input type="number" id="height">
+
+    <label>อายุ (ปี)</label>
+    <input type="number" id="age">
+
+    <label>เพศ</label>
+    <select id="gender">
+      <option value="male">ชาย</option>
+      <option value="female">หญิง</option>
+    </select>
+
+    <label>ระดับกิจกรรม</label>
+    <select id="activity">
+      <option value="1.2">นั่งทำงาน (ไม่ค่อยออกกำลัง)</option>
+      <option value="1.375">ออกกำลังกายน้อย (1-2 วัน/สัปดาห์)</option>
+      <option value="1.55">ออกกำลังกายปานกลาง (3-5 วัน/สัปดาห์)</option>
+      <option value="1.725">ออกกำลังกายหนัก (6-7 วัน/สัปดาห์)</option>
+    </select>
+
+    <button onclick="calculate()">คำนวณ</button>
+
+    <div class="result" id="result"></div>
+   </tr>
+    </table>
+  </div>
+</div>
+
+<!-- เมนูอาหาร -->
+<div id="food" class="tab-content">
+  <div class="container">
+    <h2>🍴 เมนูอาหารคลีน</h2>
+    <table id="foodTable">
+      <tr><th>ชื่อเมนู</th><th>รูป</th><th>แคลอรี่</th></tr>
+      <tr>
+        <td>ข้าวกล้อง + ฟักทองผัดไข่</td>
+        <td><img src="https://www.ktc.co.th/pub/media/Article/09/ktc-healt-food-6.webp"></td>
+        <td>320</td>
+      </tr>
+      <tr>
+        <td>ข้าวกล้อง + ต้มจับฉ่าย</td>
+        <td><img src="https://www.ktc.co.th/pub/media/Article/09/ktc-healt-food-10.webp"></td>
+        <td>280</td>
+      </tr>
+      <tr>
+        <td>โจ๊กอกไก่</td>
+        <td><img src="https://www.easycookingmenu.com/media/k2/items/cache/5e7051771328568c4bdc725564734b1b_XL.jpg"></td>
+        <td>180</td>
+      </tr>
+      <tr>
+        <td>ข้าวกล้อง+ฟักทองผัดไข่</td>
+        <td><img src="https://www.easycookingmenu.com/media/k2/items/cache/5e7051771328568c4bdc725564734b1b_XL.jpg"></td>
+        <td>320</td>
+         </tr>
+      <tr>
+        <td>ข้้าวกล้อง+ต้มจับฉ่าย</td>
+        <td><img src=https://www.ktc.co.th/pub/media/Article/09/ktc-healt-food-10.webp></td>
+        <td>280</td>
+         </tr>
+         <tr>
+    </table>
+  </div>
+</div>
+
+<!-- ท่าออกกำลังกาย -->
+<div id="workout" class="tab-content">
+  <div class="container">
+    <h2>🏋️‍♀️ ท่าออกกำลังกาย</h2>
+    <table id="workoutTable">
+      <tr><th>ชื่อท่า</th><th>รูป</th><th>จำนวนครั้ง</th><th>จำนวนเซต</th></tr>
+      <tr>
+        <td>Plank to Pushup</td>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0SW71ki3BBoi_6UPGKNRv50VqPLii4qkvJ4jqefGQp8UKJUYJ5taJsDwuC-4RwMVOQs4&usqp=CAU"></td>
+        <td>10-12 ครั้ง</td>
+        <td>2-3 เซต</td>
+      </tr>
+      <tr>
+        <td>Oblique Twists</td>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqKfz76zU_4IHeDqn65JzGLDMfCDvciAtEsy4VnR-ia6mPdO8ZgQyil6fhsBbhluvpTFI&usqp=CAU"></td>
+        <td>10-12 ครั้ง</td>
+        <td>2-3 เซต</td>
+      </tr>
+      <tr>
+        <td>Bicycle Crunch</td>
+        <td><img src="https://media.istockphoto.com/id/957699402/vector/woman-doing-abdominal-workout-with-bicycle-crunch-for-exercise-guide.jpg?s=612x612&w=0&k=20&c=lY-2nGOHjMbrxBuoS3Jxvi2FEgkkmOc9IwVGunk6zvs="></td>
+        <td>12-15 ครั้ง</td>
+        <td>2-3 เซต</td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+  <script>
+    function openTab(tabId){
+  document.querySelectorAll('.tab-content').forEach(tab=>tab.classList.remove('active'));
+  document.getElementById(tabId).classList.add('active');
+}
+
+function calculateBMI(){
+  let weight = parseFloat(document.getElementById('weight').value);
+  let height = parseFloat(document.getElementById('height').value)/100;
+  if(!weight||!height){document.getElementById('result').innerHTML="กรุณากรอกข้อมูลให้ครบ"; return;}
+  let bmi = (weight/(height*height)).toFixed(2);
+  let status="", foodVisible=[], workoutVisible=[];
+  if(bmi<18.5){status="ผอมเกินไป"; foodVisible=[0,1]; workoutVisible=[0,1];}
+  else if(bmi<23){status="น้ำหนักปกติ"; foodVisible=[0,1,2]; workoutVisible=[0,1,2];}
+  else if(bmi<25){status="น้ำหนักเกิน"; foodVisible=[0,1,2]; workoutVisible=[0,1,2];}
+  else {status="อ้วน"; foodVisible=[0,1,2]; workoutVisible=[0,1,2];}
+  document.getElementById('result').innerHTML="BMI: "+bmi+" ("+status+")";
+
+  // แสดงอาหารตามเกณฑ์
+  let rows = document.querySelectorAll("#foodTable tr");
+  rows.forEach((row,i)=>row.style.display=(i==0||foodVisible.includes(i-1))?"":"none");
+
+  // แสดงท่าออกกำลังกายตามเกณฑ์
+  let wRows = document.querySelectorAll("#workoutTable tr");
+  wRows.forEach((row,i)=>row.style.display=(i==0||workoutVisible.includes(i-1))?"":"none");
+}function calculate() {
+      const weight = parseFloat(document.getElementById("weight").value);
+      const height = parseFloat(document.getElementById("height").value);
+      const age = parseInt(document.getElementById("age").value);
+      const gender = document.getElementById("gender").value;
+      const activity = parseFloat(document.getElementById("activity").value);
+
+      if (!weight || !height || !age) {
+        document.getElementById("result").innerHTML = "⚠️ กรุณากรอกข้อมูลให้ครบ";
+        return;
+      }
+
+      // คำนวณ BMI
+      const heightM = height / 100;
+      const bmi = (weight / (heightM * heightM)).toFixed(2);
+
+      let bmiStatus = "";
+      if (bmi < 18.5) bmiStatus = "น้ำหนักน้อย / ผอม";
+      else if (bmi < 23) bmiStatus = "สมส่วน (สุขภาพดี)";
+      else if (bmi < 25) bmiStatus = "น้ำหนักเกิน";
+      else if (bmi < 30) bmiStatus = "อ้วนระดับ 1";
+      else bmiStatus = "อ้วนระดับ 2";
+
+      // คำนวณ BMR
+      let bmr;
+      if (gender === "male") {
+        bmr = 66 + (13.7 * weight) + (5 * height) - (6.8 * age);
+      } else {
+        bmr = 655 + (9.6 * weight) + (1.8 * height) - (4.7 * age);
+      }
+
+      // คำนวณ TDEE
+      const calories = (bmr * activity).toFixed(0);
+
+      // แสดงผล
+      document.getElementById("result").innerHTML =
+        `📌 <b>BMI:</b> ${bmi} (${bmiStatus}) <br>
+         🔥 <b>พลังงานที่ควรได้รับต่อวัน:</b> ${calories} kcal`;
+    }function calculate() {
+      const weight = parseFloat(document.getElementById("weight").value);
+      const height = parseFloat(document.getElementById("height").value);
+      const age = parseInt(document.getElementById("age").value);
+      const gender = document.getElementById("gender").value;
+      const activity = parseFloat(document.getElementById("activity").value);
+
+      if (!weight || !height || !age) {
+        document.getElementById("result").innerHTML = "⚠️ กรุณากรอกข้อมูลให้ครบ";
+        return;
+      }
+
+      // คำนวณ BMI
+      const heightM = height / 100;
+      const bmi = (weight / (heightM * heightM)).toFixed(2);
+
+      let bmiStatus = "";
+      if (bmi < 18.5) bmiStatus = "น้ำหนักน้อย / ผอม";
+      else if (bmi < 23) bmiStatus = "สมส่วน (สุขภาพดี)";
+      else if (bmi < 25) bmiStatus = "น้ำหนักเกิน";
+      else if (bmi < 30) bmiStatus = "อ้วนระดับ 1";
+      else bmiStatus = "อ้วนระดับ 2";
+
+      // คำนวณ BMR
+      let bmr;
+      if (gender === "male") {
+        bmr = 66 + (13.7 * weight) + (5 * height) - (6.8 * age);
+      } else {
+        bmr = 655 + (9.6 * weight) + (1.8 * height) - (4.7 * age);
+      }
+
+      // คำนวณ TDEE
+      const calories = (bmr * activity).toFixed(0);
+
+      // แสดงผล
+      document.getElementById("result").innerHTML =
+        `📌 <b>BMI:</b> ${bmi} (${bmiStatus}) <br>
+         🔥 <b>พลังงานที่ควรได้รับต่อวัน:</b> ${calories} kcal`;
+    }
+  </script>
+</body>
+</html>
